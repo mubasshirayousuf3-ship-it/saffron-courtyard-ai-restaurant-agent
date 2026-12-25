@@ -1,0 +1,2 @@
+order_id,name,email,address,items,quantity,total,status,created_at
+SC-B396855E,Ali,ali@example.com,"Clifton, Karachi","Chicken biryani (single) x 2, Mint margarita x 1, Garlic naan x 1",4,1730,Confirmed,2026-12-25T19:27+05:00

@@ -1,0 +1,2 @@
+complaint_id,order_id,description,status,created_at
+CP-A1A4579C,SC-B396855E,"Placed food order one hour ago, still not received. Estimated delivery time was 30-40 minutes.",Submitted - manager review pending,2026-12-25T20:00+05:00

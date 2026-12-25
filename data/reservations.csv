@@ -1,0 +1,3 @@
+reservation_id,name,email,date,start_time,party_size,table_no,status,created_at
+RS-2E49CAFC,Ali,ali@example.com,2026-12-27,19:00,4,4,Confirmed,2026-12-25T19:28+05:00
+RS-94B4BDCE,Ali,ali@example.com,2026-12-28,19:00,2,1,Confirmed,2026-12-25T20:03+05:00

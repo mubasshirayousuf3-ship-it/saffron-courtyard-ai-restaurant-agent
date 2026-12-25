@@ -1,0 +1,4 @@
+pydantic-ai[google]
+streamlit
+pandas
+python-dotenv
